@@ -1,0 +1,16 @@
+{
+  "name": "status-gasless-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal AI-agent + smart contract template for Status Network gasless bounty",
+  "scripts": {
+    "build": "hardhat compile",
+    "deploy:status": "hardhat run scripts/deploy.js --network statusSepolia",
+    "agent:status": "hardhat run scripts/agent-gasless.js --network statusSepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.10"
+  }
+}

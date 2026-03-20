@@ -1,0 +1,9 @@
+{
+  "network": "statusSepolia",
+  "chainId": 1660990954,
+  "txHash": "0xc9eb552659a7da3b9716eecc8b4dfce22f1cc0a09841501872d7577b5cb53964",
+  "mode": "legacy gasPrice=0",
+  "gasUsed": "30790",
+  "effectiveGasPrice": "0",
+  "executedAt": "2026-03-18T03:21:07.483Z"
+}

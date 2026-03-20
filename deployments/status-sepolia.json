@@ -1,0 +1,8 @@
+{
+  "chainId": 1660990954,
+  "network": "statusSepolia",
+  "contract": "GaslessCounter",
+  "contractAddress": "0xF50B43dfceC5b2c1D5BfCce139871f1730D5AB1c",
+  "deploymentTxHash": "0xe6e73c48b76b7a1ce3011baf6b97dcec037c3ae97c3157e2201607dd206033f7",
+  "deployedAt": "2026-03-18T03:20:45.342Z"
+}
